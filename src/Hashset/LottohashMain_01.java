@@ -1,0 +1,28 @@
+package Hashset;
+
+import java.util.HashSet;
+import java.util.Random;
+import java.util.TreeSet;
+
+public class LottohashMain_01 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//HashSet<Integer> lotto=new HashSet<Integer>();
+		TreeSet<Integer> lotto=new TreeSet<Integer>();
+		
+		while(true) {
+			
+			int v=new Random().nextInt(45)+1;
+			
+			lotto.add(v);
+			
+			if(lotto.size() >=6) {
+				break;
+			} //if
+		} //while
+		System.out.println(lotto);
+	}
+// 정렬 필요 = treeset , 필요없다 = hashset
+}

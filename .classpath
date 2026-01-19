@@ -6,5 +6,6 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry excluding="Chapter12/Clone/ArrayCloneMain_01.java" kind="src" path="src"/>
+	<classpathentry kind="lib" path="ojdbc8.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
